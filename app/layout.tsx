@@ -5,7 +5,6 @@ import { CartProvider } from "@/context/CartContext";
 import { AuthProvider } from "@/context/AuthContext";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ProtectedRoute from "@/components/ProtectedRoute";
 
 const cairo = Cairo({
   variable: "--font-cairo",
@@ -32,7 +31,7 @@ export default function RootLayout({
         <AuthProvider>
           <CartProvider>
             <Navbar />
-            <ProtectedRoute>{children}</ProtectedRoute>
+            {children}
             <Footer />
           </CartProvider>
         </AuthProvider>
